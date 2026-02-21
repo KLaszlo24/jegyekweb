@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Élménytúra_KL</title>
+  </head>
+  <body>
+    <h1>Élménytúra jegyek rendelése: </h1>
+    <form id="JegyekForm">
+      <div>
+        <label>Név: </label>
+        <input type="text" id="nevInput" required>
+      </div>
+      <div>
+        <label>Esemény: </label>
+        <select id="esemenyKivalasztas" required></select>
+      </div>
+      <div>
+        <label>Darabszám: </label>
+        <input type="number" min="1" id="numberInput" required>
+      </div>
+
+      <button type="submit">Megrendelés</button>
+    </form>
+
+    <br>
+
+    <table>
+    <thead>
+      <tr>
+        <th>Név</th>
+        <th>Esemény</th>
+        <th>Ár</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2"><strong>Végösszeg: </strong></td>
+        <td id="TeljesOsszeg">0 Ft</td>
+      </tr>
+    </tfoot>
+  </table>
+
+
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
